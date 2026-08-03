@@ -1,0 +1,16 @@
+{
+    "name": "Spotify DJ Assistant",
+    "description": "An assistant designed to seamlessly transition your songs, stress-free",
+    "version": "1.0",
+    "manifest_version": 3,
+    "icons":{
+        "16":"media/icon.jpg",
+        "32":"media/icon.jpg",
+        "48":"media/icon.jpg",
+        "128":"media/icon.jpg"
+    },
+    "action":{
+        "default_popup":"popup.html",
+        "default_icon": "media/icon.jpg"
+    }
+}
